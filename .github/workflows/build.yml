@@ -17,10 +17,8 @@ jobs:
       - name: Cache JieLi toolchain
         uses: actions/cache@v4
         with:
-          path: |
-            C:\JL
-            C:\JL_extract
-          key: jieli-2.5.3-v1
+          path: C:\JL_extract
+          key: jieli-2.5.3-innoextract-v2
 
       - name: Cache WASI SDK
         uses: actions/cache@v4
